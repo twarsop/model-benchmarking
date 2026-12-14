@@ -31,8 +31,7 @@ We will adopt the following structure for this repository:
 - /tasks - dir containing all of the tasks
   - /(task)
     - readme explaining the task, input and plan 
-    - /input - the starting position for the task
-    - /plan - contains any planning information and files needed for the agent team
+    - /input - the starting position for the task. This will include both the code and a /.agent-team/plans for that will contain a singular plan that defines the task 
     - /(models) - the results of executing with the models
 
 ## Results

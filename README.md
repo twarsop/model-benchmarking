@@ -6,6 +6,14 @@ To start off with these tests will also be based on actual pieces of work that I
 
 To be able to run these tests in a repeatable way, each test will have a defined plan that can be used to execute via the agents team pattern that I have already defined in (insert repo here). This is handy to use for such testing because 1) you can use the same plan over and over again, so we define toy have the same input and 2) the agents team pattern allows for the model to be easily specified via a configuration file.
 
+## How the models get tested
+
+In the agent team pattern there are many possible choices for changing models. For example there are: the governor, reviewer and then for each unit there is an implementer, tester and reviewer. Testing different models for each of these would lead to a large combination space of models. So to make things simpler we will adopt the following testing strategy:
+
+- Two groups where the models can be changed. Group 1 = governor and final reviewer, group 2 = unit implementer, tester and reviewer
+- Every agent in a group uses the same model
+- Group 1 models must be an equal or “higher” model
+
 ## Metrics
 
 The metrics we are interested in for the different models are:

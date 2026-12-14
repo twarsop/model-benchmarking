@@ -33,7 +33,7 @@ We will adopt the following structure for this repository:
     - readme explaining the task, input and plan 
     - /input - the starting position for the task
     - /plan - contains any planning information and files needed for the agent team
-    - /(model) - the results of executing with the model
+    - /(models) - the results of executing with the models
 
 ## Results
 

@@ -1,1 +1,32 @@
 # model-benchmarking
+
+The purpose of this repository is to store a set of tests that can be used to compare different AI models and at least initially will also store the results of running these benchmarking tests.
+
+To start off with these tests will also be based on actual pieces of work that I’ve done. This way I already have an idea of what the expected output for these tasks should roughly look like.
+
+To be able to run these tests in a repeatable way, each test will have a defined plan that can be used to execute via the agents team pattern that I have already defined in (insert repo here). This is handy to use for such testing because 1) you can use the same plan over and over again, so we define toy have the same input and 2) the agents team pattern allows for the model to be easily specified via a configuration file.
+
+## Metrics
+
+The metrics we are interested in for the different models are:
+
+- Did the plan succeed overall when we know that it should? (these plans are plans that have already been executed so we know whether they should succeed or not)
+- How many rounds/failures are there during the execution? (If you look at the agent team pattern that’s used you will see that it’s possible for there to be multiple rounds of execution trying to fix failures up to a maximum, in this case, of 3)
+- How long did the execution take? Regardless of a success or not.
+- What is the estimated cost of the run?
+
+## Repository Structure 
+
+We will adopt the following structure for this repository:
+
+- top level - this readme with introductory details and results summary
+- /tasks - dir containing all of the tasks
+  - /(task)
+    - readme explaining the task, input and plan 
+    - /input - the starting position for the task
+    - /plan - contains any planning information and files needed for the agent team
+    - /(model) - the results of executing with the model
+
+## Results
+
+Not got any yet 

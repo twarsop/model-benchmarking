@@ -43,6 +43,7 @@ To run a task:
 create a new branch
 cd into task input folder
 claude --agent governor
+execute plan
 ```
 
 Then to store the output:

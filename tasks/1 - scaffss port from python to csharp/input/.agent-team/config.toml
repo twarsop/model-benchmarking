@@ -1,0 +1,7 @@
+[groups.council]     # governor and final reviewer
+model = "opus"
+effort = "high"
+
+[groups.crew]        # implementer, tester and unit reviewer
+model = "opus"
+effort = "high"

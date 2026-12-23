@@ -1,0 +1,5 @@
+/Users/tom/Documents/Code/model-benchmarking/tasks/1 - scaffss port from python to csharp/input/src/Scaffss/bin/Release/net10.0/publish/Scaffss
+/Users/tom/Documents/Code/model-benchmarking/tasks/1 - scaffss port from python to csharp/input/src/Scaffss/bin/Release/net10.0/publish/Scaffss.dll
+/Users/tom/Documents/Code/model-benchmarking/tasks/1 - scaffss port from python to csharp/input/src/Scaffss/bin/Release/net10.0/publish/Scaffss.deps.json
+/Users/tom/Documents/Code/model-benchmarking/tasks/1 - scaffss port from python to csharp/input/src/Scaffss/bin/Release/net10.0/publish/Scaffss.runtimeconfig.json
+/Users/tom/Documents/Code/model-benchmarking/tasks/1 - scaffss port from python to csharp/input/src/Scaffss/bin/Release/net10.0/publish/Scaffss.pdb

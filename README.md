@@ -32,7 +32,7 @@ We will adopt the following structure for this repository:
   - /(task)
     - readme explaining the task, input and plan 
     - /input - the starting position for the task. This will include both the code and a /.agent-team/plans for that will contain a singular plan that defines the task 
-    - /output - containing folder for all the output runs
+    - /results - containing folder for all the output runs
       - /(models) - the results of executing with the models
 
 ## Running a Task and Storing the Output

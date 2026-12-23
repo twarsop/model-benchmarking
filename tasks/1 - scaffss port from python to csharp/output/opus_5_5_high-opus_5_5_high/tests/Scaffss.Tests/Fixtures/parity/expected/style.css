@@ -1,0 +1,11 @@
+/* Parity Site 1.2.3 */
+* {
+  margin: 0;
+}
+/* reset 1.2.3 */
+@media print {
+    * {
+      margin: 0;
+    }
+    /* reset 1.2.3 */
+}

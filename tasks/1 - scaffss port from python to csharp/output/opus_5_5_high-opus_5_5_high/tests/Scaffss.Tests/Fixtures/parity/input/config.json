@@ -1,0 +1,10 @@
+{
+  "title": "Parity Site",
+  "version": "1.2.3",
+  "count": 42,
+  "above_int64": 12345678901234567890,
+  "above_uint64": 123456789012345678901234567890,
+  "enabled": true,
+  "disabled": false,
+  "nothing": null
+}

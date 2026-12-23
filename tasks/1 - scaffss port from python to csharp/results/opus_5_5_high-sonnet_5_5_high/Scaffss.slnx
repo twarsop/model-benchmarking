@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Scaffss/Scaffss.csproj" />
+  <Project Path="tests/Scaffss.Tests/Scaffss.Tests.csproj" />
+</Solution>

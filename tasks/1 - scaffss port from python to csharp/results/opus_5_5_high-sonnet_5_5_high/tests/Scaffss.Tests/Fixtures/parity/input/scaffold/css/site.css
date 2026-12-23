@@ -1,0 +1,4 @@
+/* {{ title }} */
+{{{ base.css }}}
+  {{{ base.css }}}
+a::after { content: "{{ version }}"; }

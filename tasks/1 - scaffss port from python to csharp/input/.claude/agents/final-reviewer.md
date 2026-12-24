@@ -1,7 +1,7 @@
 ---
 name: final-reviewer
 description: "Council: the final reviewer. Read-only review of the full combined diff with fresh context. Returns VERDICT PASS or FAIL."
-model: claude-opus-5-6
+model: claude-sonnet-5-6
 effort: high
 tools: Read, Grep, Glob, Bash
 ---

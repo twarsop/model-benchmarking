@@ -1,0 +1,9 @@
+{
+  "title": "Parity Site",
+  "version": "1.2.3",
+  "count": 7,
+  "big": 123456789012345678901234567890,
+  "yes": true,
+  "no": false,
+  "nothing": null
+}

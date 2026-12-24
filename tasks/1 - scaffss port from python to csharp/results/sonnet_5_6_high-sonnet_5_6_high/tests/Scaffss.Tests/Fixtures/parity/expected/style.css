@@ -1,0 +1,11 @@
+:root {
+  --count: 7;
+}
+body::after {
+    content: "Parity Site 1.2.3";
+}
+@media print {
+    :root {
+      --count: 7;
+    }
+}

@@ -1,0 +1,7 @@
+{{{ theme.css }}}
+body::after {
+    content: "{{ title }} {{ version }}";
+}
+@media print {
+    {{{ theme.css }}}
+}

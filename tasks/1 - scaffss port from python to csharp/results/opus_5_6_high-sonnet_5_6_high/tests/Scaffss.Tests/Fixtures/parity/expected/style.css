@@ -1,0 +1,6 @@
+:root { --site-name: "SCAFFSS Parity"; }
+body {
+    color: #336699;
+    margin: 0;
+}
+a { color: #336699; }

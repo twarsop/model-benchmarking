@@ -1,0 +1,11 @@
+{
+    "title": "SCAFFSS Parity",
+    "version": "1.2.0-rc.1",
+    "colour": "#336699",
+    "count": 7,
+    "big": 12345678901234567890,
+    "huge": 123456789012345678901234567890,
+    "enabled": true,
+    "disabled": false,
+    "nothing": null
+}

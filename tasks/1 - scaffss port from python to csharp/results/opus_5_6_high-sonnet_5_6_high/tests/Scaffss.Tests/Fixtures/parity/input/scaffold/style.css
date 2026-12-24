@@ -1,0 +1,5 @@
+:root { --site-name: "{{ title }}"; }
+body {
+    {{{ theme.css }}}
+}
+a { color: {{colour}}; }

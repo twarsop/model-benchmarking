@@ -1,0 +1,10 @@
+body { font-family: "Parity Site"; }
+.banner {
+  color: red;
+  content: "1.2.3";
+}
+  .banner {
+    color: red;
+    content: "1.2.3";
+  }
+.v::after { content: "1.2.3 7"; }

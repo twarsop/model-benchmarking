@@ -1,7 +1,7 @@
 [groups.council]     # governor and final reviewer
-model = "claude-sonnet-5-6"
+model = "claude-sonnet-5-5"
 effort = "high"
 
 [groups.crew]        # implementer, tester and unit reviewer
-model = "claude-sonnet-5-6"
+model = "claude-sonnet-5-5"
 effort = "high"

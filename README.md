@@ -57,4 +57,14 @@ push
 
 ## Results
 
-Not got any yet 
+### Task 1 - scaffss port from python to c sharp
+
+
+| Council/Crew Models | Status | Fix Rounds | Time | Tokens | Cost |
+| ------------------- | ------ | ---------- | ---- | ------ | ---- |
+| Sonnet 5.5 High/Sonnet 5.5 High | Done | 0 | 37m | 6.5M | ~$3.56 |
+| Sonnet 5.6 High/Sonnet 5.6 High | Done| 0 | 1h 17m | 9.55M | ~$5.55 |
+| Opus 5.5 High/Sonnet 5.5 High | Done | 3 | 32m | 10.62M | ~$6.58 |
+| Opus 5.6 High/Sonnet 5.6 High | Done | 0 | 54m | 6.47M | ~$6.07 |
+| Opus 5.5 High/Opus 5.5 High | Done | 2 | 1h 38m | 9.02M | ~$10.57 |
+| Opus 5.6 High/Opus 5.6 High | Done | 4 | 1h 44m | 12.02M | ~$13.50 |
